@@ -1,5 +1,6 @@
 package singleton;
 
+import facade.Facade;
 import strategy.Comportamento;
 import strategy.ComportamentoAgressivo;
 import strategy.ComportamentoDesenfensivo;
@@ -40,5 +41,15 @@ public class Test {
         Robo robo = new Robo();
         robo.setStrategy(normal);
         robo.mover();
+        robo.setStrategy(defensivo);
+        robo.mover();
+        robo.setStrategy(agressivo);
+        robo.mover();
+
+
+        // FACEDE
+
+        Facade facade = new Facade();
+        facade.migrarCliente("Julia", "33223");
     }
 }
